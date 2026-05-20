@@ -1,0 +1,5 @@
+@import url("./styles/global.css");
+@import "tailwindcss";
+@tailwind utilities;
+
+
